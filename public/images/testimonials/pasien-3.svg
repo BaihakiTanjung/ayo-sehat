@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80" role="img" aria-labelledby="pasien3t">
+  <title id="pasien3t">Avatar pasien</title>
+  <circle cx="40" cy="40" r="40" fill="#E0F2FE"/>
+  <path d="M12 80c0-15 12-24 28-24s28 9 28 24z" fill="#0077B6"/>
+  <ellipse cx="40" cy="38" rx="15" ry="17" fill="#C98F6C"/>
+  <path d="M24 38c0-12 7-19 16-19s16 7 16 19c0 3-1 6-2 8 1-8-5-14-14-14s-15 6-14 14c-1-2-2-5-2-8z" fill="(36, 26, 20)"/>
+  <g fill="#0F172A" fill-opacity=".7"><circle cx="34" cy="37" r="1.8"/><circle cx="46" cy="37" r="1.8"/></g>
+  <path d="M36 45q4 3 8 0" fill="none" stroke="#0F172A" stroke-opacity=".5" stroke-width="2" stroke-linecap="round"/>
+</svg>

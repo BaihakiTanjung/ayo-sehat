@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">AYO SEHAT Monogram</title>
+  <desc id="desc">Interlocking letters A and S forming a medical cross in negative space. Teal on white or white on teal.</desc>
+
+  <!-- Monogram group - uses currentColor for CSS color control -->
+  <g fill="none" stroke="#0077B6" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- A: left diagonal, right diagonal, crossbar -->
+    <path d="M36 84 L48 36 L60 84"/>
+    <path d="M42 60 L54 60"/>
+
+    <!-- S: three connected curves forming S shape -->
+    <path d="M72 42 C72 36 78 36 78 36 C84 36 84 42 84 42 C84 48 78 54 72 54 C66 54 60 48 60 42"/>
+    <path d="M60 66 C66 72 78 72 78 66 C78 60 66 60 60 60 C54 60 48 66 48 66 C48 72 60 78 66 78"/>
+
+    <!-- Medical cross in A's counter (negative space) -->
+    <g stroke-width="6" opacity="0.7">
+      <path d="M48 46 V54"/>
+      <path d="M46 50 H50"/>
+    </g>
+  </g>
+</svg>

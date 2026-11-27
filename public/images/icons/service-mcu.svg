@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none"
+  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="mcut">
+  <title id="mcut">Medical Check-Up</title>
+  <rect x="10" y="7" width="26" height="34" rx="4"/>
+  <path d="M19 7V5h8v2"/>
+  <path d="M16 20l4 4 6-7"/>
+  <path d="M16 31h14M16 37h9"/>
+</svg>

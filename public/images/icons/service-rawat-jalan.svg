@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none"
+  stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="rawat-jalant">
+  <title id="rawat-jalant">Rawat Jalan</title>
+  <path d="M9 40V14l7-4v30"/>
+  <path d="M16 20h14a5 5 0 0 1 5 5v15"/>
+  <path d="M9 40h30"/>
+  <circle cx="30" cy="12" r="4"/>
+  <path d="M30 16v9M26 25l4-2 4 2"/>
+</svg>

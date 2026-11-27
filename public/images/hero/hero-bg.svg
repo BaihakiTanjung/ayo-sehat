@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="t d">
+  <title id="t">AYO SEHAT — abstract medical hero</title>
+  <desc id="d">Teal and blue gradient with ECG line, medical crosses and soft light forms.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1200" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0077B6"/><stop offset="1" stop-color="#00B4D8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.22" r="0.55">
+      <stop offset="0" stop-color="#99F6E4" stop-opacity=".55"/><stop offset="1" stop-color="#99F6E4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="600" fill="url(#g)"/>
+  <rect width="1200" height="600" fill="url(#grid)"/>
+  <rect width="1200" height="600" fill="url(#glow)"/>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity=".22" stroke-width="2">
+    <circle cx="960" cy="150" r="130"/><circle cx="960" cy="150" r="190"/>
+    <circle cx="180" cy="480" r="110"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity=".12">
+    <rect x="120" y="120" width="120" height="36" rx="18"/>
+    <rect x="120" y="176" width="72" height="36" rx="18"/>
+  </g>
+  <g fill="none" stroke="#FFFFFF" stroke-opacity=".85" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 380 H300 l30 -70 l28 130 l30 -110 l26 50 H600"/>
+    <path d="M690 240 h-26 v-26 h-22 v26 h-26 v22 h26 v26 h22 v-26 h26z" stroke-width="3" stroke-opacity=".75"/>
+  </g>
+  <g fill="#FFFFFF" fill-opacity=".9">
+    <circle cx="600" cy="380" r="7"/>
+  </g>
+  <rect y="520" width="1200" height="80" fill="#004D7A" fill-opacity=".28"/>
+</svg>
